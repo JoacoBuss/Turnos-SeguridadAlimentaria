@@ -1,0 +1,16 @@
+{
+  "name": "turnos_separado_con_google_backend",
+  "version": "1.0.0",
+  "description": "- public/index.html  → HTML - public/data.js     → DATA (PRODUCTOS) - public/app.js      → JS (lógica + submit) - server.js          → Express + proxy a Apps Script (evita CORS)",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
